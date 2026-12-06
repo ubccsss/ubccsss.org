@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="{{ .Lang }}">
+  {{ partial "cssrc/metadata" . }}
+  <body class="bg-light pt-3">
+    {{ partial "cssrc/header" . }}
+    <main class="cssrc-proceedings">
+      <div class="cssrc-submissions-inner">
+        <a class="cssrc-proceedings-back" href="/cssrc/"
+          >Back to the Conference</a
+        >
+        <div class="cssrc-proceedings-intro">
+          <h1>{{ .Title }}</h1>
+          <p>CSSRC 2nd Edition<br />November 6, 2026</p>
+          <div
+            class="cssrc-proceedings-sections"
+            aria-label="Proceedings sections">
+            <a href="#papers">Papers ({{ len .Params.papers }})</a>
+            <a href="#posters">Posters ({{ len .Params.posters }})</a>
+          </div>
+        </div>
+        {{ range slice (dict "id" "papers" "title" "Papers" "entries" .Params.papers "unshared" .Params.unsharedPapers) (dict "id" "posters" "title" "Posters" "entries" .Params.posters "unshared" .Params.unsharedPosters) }}
+          <section
+            class="cssrc-proceedings-section"
+            id="{{ .id }}"
+            aria-labelledby="{{ .id }}-heading">
+            <h2 id="{{ .id }}-heading">{{ .title }}</h2>
+            <ul class="cssrc-proceedings-list">
+              {{ range .entries }}
+                {{ $entry := . }}
+                <li id="submission-{{ .id }}">
+                  <article aria-labelledby="title-{{ .id }}">
+                    {{ with .award }}
+                      <p class="cssrc-proceedings-award">{{ . }}</p>
+                    {{ end }}
+                    <h3 id="title-{{ .id }}">{{ .title }}</h3>
+                    <p class="cssrc-proceedings-authors">
+                      <strong>Authors:</strong>{{ " " }}
+                      {{- range $i, $name := .authors -}}
+                        {{- if $i }}{{ ", " }}{{ end -}}
+                        {{- if in $entry.submittingAuthors $name -}}
+                          <strong class="cssrc-submitting-author"
+                            >{{ $name }}</strong
+                          >
+                        {{- else -}}
+                          {{- $name -}}
+                        {{- end -}}
+                      {{- end -}}
+                    </p>
+                    <dl class="cssrc-proceedings-topics">
+                      <dt>Topics</dt>
+                      <dd>{{ delimit .topics ", " }}</dd>
+                    </dl>
+                    <div class="cssrc-proceedings-files">
+                      {{ range .files }}
+                        {{ $url := .url }}
+                        {{ if $url }}
+                          <a
+                            href="{{ $url }}"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            >{{ .label }}</a
+                          >
+                        {{ end }}
+                      {{ end }}
+                    </div>
+                  </article>
+                </li>
+              {{ end }}
+            </ul>
+            {{ with .unshared }}
+              <div class="cssrc-proceedings-unshared">
+                <h3>
+                  Additional presenters
+                  <span>(papers not publicly available)</span>
+                </h3>
+                <ul>
+                  {{ range . }}
+                    <li>
+                      <span>{{ .name }}</span>
+                      {{ with .award }}
+                        <span class="cssrc-proceedings-award">{{ . }}</span>
+                      {{ end }}
+                    </li>
+                  {{ end }}
+                </ul>
+              </div>
+            {{ end }}
+          </section>
+        {{ end }}
+      </div>
+    </main>
+    {{ partial "cssrc/footer" . }}
+  </body>
+</html>

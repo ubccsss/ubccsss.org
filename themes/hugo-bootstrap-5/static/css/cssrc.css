@@ -616,6 +616,142 @@ footer .copyright a:hover {
 .cssrc-submissions {
   padding: 2.5rem 1.5rem 4rem;
 }
+.cssrc-proceedings {
+  padding: 2.5rem 1.5rem 4rem;
+}
+.cssrc-proceedings-back {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+.cssrc-proceedings-intro {
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--cloudy-blue);
+}
+.cssrc-proceedings-intro h1 {
+  color: var(--text-secondary);
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  margin-bottom: 0.75rem;
+}
+.cssrc-proceedings-intro p {
+  font-size: 1.1rem;
+}
+.cssrc-proceedings-sections,
+.cssrc-proceedings-files {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  font-family: "Source Sans 3", sans-serif;
+  font-weight: 600;
+}
+.cssrc-proceedings-section {
+  margin-top: 2.5rem;
+  scroll-margin-top: 6rem;
+}
+.cssrc-proceedings-section h2 {
+  font-size: 1.6rem;
+  letter-spacing: normal;
+  margin-bottom: 0.5rem;
+}
+.cssrc-proceedings-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 3rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.cssrc-proceedings-list > li {
+  min-width: 0;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--blue-chalk);
+}
+.cssrc-proceedings-list article {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  height: 100%;
+}
+.cssrc-proceedings-list h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0 0 0.5rem;
+}
+.cssrc-proceedings-list p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+.cssrc-proceedings-authors .cssrc-submitting-author {
+  color: var(--text-secondary);
+}
+.cssrc-proceedings-topics {
+  margin: 0.75rem 0 1rem;
+  color: var(--text-primary);
+  font-family: "Source Sans 3", sans-serif;
+}
+.cssrc-proceedings-topics dt {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.cssrc-proceedings-topics dd {
+  font-size: 1rem;
+  margin: 0.25rem 0 0;
+}
+.cssrc-proceedings-files {
+  margin-top: auto;
+  font-size: 1rem;
+}
+.cssrc-proceedings-list .cssrc-proceedings-award,
+.cssrc-proceedings-unshared .cssrc-proceedings-award {
+  padding: 0.2rem 0.6rem;
+  margin-bottom: 0.65rem;
+  border-radius: 4px;
+  background: var(--tequila);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.cssrc-proceedings-unshared {
+  margin-top: 1.5rem;
+}
+.cssrc-proceedings-unshared h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.cssrc-proceedings-unshared h3 span {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+.cssrc-proceedings-unshared ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.75rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.cssrc-proceedings-unshared li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.6rem;
+  font-size: 1rem;
+}
+.cssrc-proceedings-unshared .cssrc-proceedings-award {
+  margin: 0;
+}
+@media only screen and (max-width: 767px) {
+  .cssrc-proceedings {
+    padding: 2rem 1rem 3rem;
+  }
+  .cssrc-proceedings-list {
+    grid-template-columns: 1fr;
+  }
+}
 .cssrc-submissions-inner {
   max-width: 1120px;
   margin: 0 auto;

@@ -18,6 +18,9 @@ linkButtons:
       - text: Program Schedule
         link: "#program"
         target: _self
+      - text: Proceedings
+        link: /cssrc/proceedings/
+        target: _self
 schedule:
   - event: "Registration & Light Breakfast"
     from: "8:30 AM"

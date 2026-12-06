@@ -10,12 +10,21 @@
           src="/files/cssrc/2026/cssrc-2nd-edition-logo.svg"
           alt="CSSRC Logo" />
       </a>
-      <a
-        class="cssrc-nav-link text-decoration-none"
-        href="/cssrc/submissions/"
-        {{ if eq .Layout "cssrc-submissions" }}aria-current="page"{{ end }}
-        >Submission Information</a
-      >
+      <div
+        class="d-flex flex-column flex-sm-row align-items-end align-items-sm-center gap-1 gap-sm-4">
+        <a
+          class="cssrc-nav-link text-decoration-none"
+          href="/cssrc/proceedings/"
+          {{ if eq .Layout "cssrc-proceedings" }}aria-current="page"{{ end }}
+          >Proceedings</a
+        >
+        <a
+          class="cssrc-nav-link text-decoration-none"
+          href="/cssrc/submissions/"
+          {{ if eq .Layout "cssrc-submissions" }}aria-current="page"{{ end }}
+          >Submission Information</a
+        >
+      </div>
     </div>
   </nav>
 </header>
