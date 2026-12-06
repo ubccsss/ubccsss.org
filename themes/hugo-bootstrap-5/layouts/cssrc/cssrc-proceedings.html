@@ -14,8 +14,14 @@
           <div
             class="cssrc-proceedings-sections"
             aria-label="Proceedings sections">
-            <a href="#papers">Papers ({{ len .Params.papers }})</a>
-            <a href="#posters">Posters ({{ len .Params.posters }})</a>
+            <a href="#papers"
+              >Papers
+              ({{ add (len .Params.papers) (len (.Params.unsharedPapers | default slice)) }})</a
+            >
+            <a href="#posters"
+              >Posters
+              ({{ add (len .Params.posters) (len (.Params.unsharedPosters | default slice)) }})</a
+            >
           </div>
         </div>
         {{ range slice (dict "id" "papers" "title" "Papers" "entries" .Params.papers "unshared" .Params.unsharedPapers) (dict "id" "posters" "title" "Posters" "entries" .Params.posters "unshared" .Params.unsharedPosters) }}
