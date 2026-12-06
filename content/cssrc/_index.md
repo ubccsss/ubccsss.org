@@ -3,23 +3,17 @@ title: Home
 layout: cssrc-main
 linkButtons:
   - row:
-      - text: RSVP
-        link: https://my.cs.ubc.ca/event/2026/11/cs-student-research-conference-cssrc
-      - text: Submission Information
-        link: /cssrc/submissions/
+      - text: Proceedings
+        link: /cssrc/proceedings/
+        target: _self
+      - text: Program Schedule
+        link: "#program"
         target: _self
   - row:
       - text: Join the Discord
         link: https://discord.gg/uWPuBTYwhs
       - text: Past Conference Page
         link: /cssrc/26
-        target: _self
-  - row:
-      - text: Program Schedule
-        link: "#program"
-        target: _self
-      - text: Proceedings
-        link: /cssrc/proceedings/
         target: _self
 schedule:
   - event: "Registration & Light Breakfast"
