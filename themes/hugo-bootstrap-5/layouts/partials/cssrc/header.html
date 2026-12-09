@@ -1,7 +1,8 @@
 <header class="mb-5">
   <nav
     id="navbar"
-    class="cssrc-current-nav fixed-top navbar px-3 px-lg-4 border-bottom py-1">
+    aria-label="Conference navigation"
+    class="cssrc-current-nav fixed-top navbar navbar-expand-md px-3 px-lg-4 border-bottom py-1">
     <div
       class="container-fluid mx-lg-2 d-flex align-items-center justify-content-between">
       <a class="navbar-brand" href="/cssrc">
@@ -10,12 +11,43 @@
           src="/files/cssrc/2026/cssrc-2nd-edition-logo.svg"
           alt="CSSRC Logo" />
       </a>
-      <a
-        class="cssrc-nav-link text-decoration-none"
-        href="/cssrc/submissions/"
-        {{ if eq .Layout "cssrc-submissions" }}aria-current="page"{{ end }}
-        >Submission Information</a
-      >
+      <button
+        class="navbar-toggler cssrc-menu-toggle collapsed"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#cssrc-navigation"
+        aria-controls="cssrc-navigation"
+        aria-expanded="false"
+        aria-label="Toggle conference menu">
+        <svg
+          width="20"
+          height="20"
+          viewBox="0 0 20 20"
+          fill="none"
+          aria-hidden="true">
+          <path
+            d="M3 5h14M3 10h14M3 15h14"
+            stroke="currentColor"
+            stroke-width="1.5" />
+        </svg>
+        Menu
+      </button>
+      <div id="cssrc-navigation" class="collapse navbar-collapse flex-grow-0">
+        <div class="cssrc-nav-links">
+          <a
+            class="cssrc-nav-link text-decoration-none"
+            href="/cssrc/proceedings/"
+            {{ if eq .Layout "cssrc-proceedings" }}aria-current="page"{{ end }}
+            >Proceedings</a
+          >
+          <a
+            class="cssrc-nav-link text-decoration-none"
+            href="/cssrc/submissions/"
+            {{ if eq .Layout "cssrc-submissions" }}aria-current="page"{{ end }}
+            >Submission Information</a
+          >
+        </div>
+      </div>
     </div>
   </nav>
 </header>

@@ -8,7 +8,8 @@
 
 
     <section class="h-100">
-      <div class="hero flex-column align-items-center text-center gap-5">
+      <div
+        class="hero cssrc-archive-hero flex-column align-items-center text-center">
         <div class="hero-title hero-title-compact px-4">
           <h4>The 2nd Edition</h4>
           <h1>UBC CS Student Research Conference</h1>
@@ -16,7 +17,7 @@
 
         <div class="hero-details px-lg-0 px-2">
           <h4>
-            November 6, 2026 at the
+            Held on November 6, 2026 at the
             <a href="https://maps.ubc.ca/?code=ICCS" target="_blank"
               >ICICS/CS building</a
             >
@@ -24,37 +25,27 @@
           <h5>Brought to you by the UBC CSGSA & CSSS</h5>
         </div>
 
-        <div
-          class="countdown d-flex justify-content-center gap-3 gap-sm-4"
-          id="countdown"
-          data-target="2026-11-06T00:00:00">
-          <div class="countdown-unit">
-            <span class="countdown-number"
-              ><span class="countdown-digits" id="cd-days">00</span></span
-            >
-            <span class="countdown-label">Days</span>
-          </div>
-          <div class="countdown-unit">
-            <span class="countdown-number"
-              ><span class="countdown-digits" id="cd-hours">00</span></span
-            >
-            <span class="countdown-label">Hours</span>
-          </div>
-          <div class="countdown-unit">
-            <span class="countdown-number"
-              ><span class="countdown-digits" id="cd-minutes">00</span></span
-            >
-            <span class="countdown-label">Minutes</span>
-          </div>
-          <div class="countdown-unit">
-            <span class="countdown-number"
-              ><span class="countdown-digits" id="cd-seconds">00</span></span
-            >
-            <span class="countdown-label">Seconds</span>
+        <div class="cssrc-event-recap">
+          <p class="cssrc-event-status">CSSRC 2nd Edition has concluded.</p>
+          <p>
+            From all of us on the organizing team, thank you to our authors,
+            attendees, presenters, panelists, and sponsors. We’re grateful for
+            the time, ideas, and support you brought to the conference, and for
+            the chance to bring this community together.
+          </p>
+          <div class="cssrc-event-signoff">
+            <p>We hope to see you again next year!</p>
+            <img
+              class="cssrc-event-stamp"
+              src="/files/cssrc/2026/cssrc-logo.svg"
+              width="80"
+              height="80"
+              alt=""
+              aria-hidden="true" />
           </div>
         </div>
 
-        <div class="buttons mb-0 mb-sm-5 d-flex flex-column gap-2 gap-sm-3">
+        <div class="buttons d-flex flex-column gap-2 gap-sm-3">
           {{ range .Params.linkButtons }}
             <div
               class="d-flex flex-row flex-wrap gap-2 gap-sm-3 justify-content-center align-items-center">
@@ -89,8 +80,9 @@
           <h2>About the Conference</h2>
           <div>
             <p>
-              The UBC CS Student Research Conference (CSSRC) is back for its 2nd
-              Edition!
+              The 2nd UBC CS Student Research Conference (CSSRC) took place on
+              November 6, 2026, bringing together student researchers for talks,
+              posters, workshops, and a research career panel.
             </p>
             <p>
               Our mission is to celebrate and advance graduate and undergraduate
@@ -115,17 +107,17 @@
               presentations, and networking opportunities.
             </p>
             <p>
-              We're excited to expand the footprint of the CSSRC and cement it
-              as a yearly premier venue at UBC to elevate and support
-              researchers in the CS community.
+              CSSRC will continue to support student research and connections
+              across the UBC computer science community. Check back for updates
+              on next year's conference.
             </p>
             <p class="pb-4">
-              We look forward to seeing you on November 6 at the ICICS/CS
-              Building. Feel free to join our
+              Explore the <a href="/cssrc/proceedings/">proceedings</a> from
+              this edition, or join our
               <a href="https://discord.gg/uWPuBTYwhs" target="_blank"
                 >Discord</a
               >
-              if you have any questions!
+              for conference updates and questions.
             </p>
           </div>
         </div>
@@ -149,7 +141,7 @@
             {{ end }}
           </div>
           <p class="small mt-3 mb-0">
-            * Priority goes to registered attendees.
+            * Lunch priority was given to registered attendees.
           </p>
         </div>
       </div>
@@ -258,41 +250,5 @@
 
     {{ partial "cssrc/footer" . }}
 
-
-    <script>
-      (function () {
-        var el = document.getElementById("countdown");
-        if (!el) return;
-
-        var target = new Date(el.dataset.target).getTime();
-        var daysEl = document.getElementById("cd-days");
-        var hoursEl = document.getElementById("cd-hours");
-        var minutesEl = document.getElementById("cd-minutes");
-        var secondsEl = document.getElementById("cd-seconds");
-
-        function pad(n) {
-          return String(n).padStart(2, "0");
-        }
-
-        function tick() {
-          var diff = target - Date.now();
-          if (diff <= 0) {
-            daysEl.textContent = "00";
-            hoursEl.textContent = "00";
-            minutesEl.textContent = "00";
-            secondsEl.textContent = "00";
-            clearInterval(interval);
-            return;
-          }
-          daysEl.textContent = pad(Math.floor(diff / 86400000));
-          hoursEl.textContent = pad(Math.floor((diff / 3600000) % 24));
-          minutesEl.textContent = pad(Math.floor((diff / 60000) % 60));
-          secondsEl.textContent = pad(Math.floor((diff / 1000) % 60));
-        }
-
-        tick();
-        var interval = setInterval(tick, 1000);
-      })();
-    </script>
   </body>
 </html>
