@@ -3,6 +3,7 @@ title: Sponsorship
 layout: sponsorship
 description: Partner with the UBC Computer Science Student Society — pricing and packages are in the 2026–27 sponsorship document.
 ---
+
 <div class="sp-shell">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="sp-cube" viewBox="0 0 120 140">
@@ -30,6 +31,12 @@ description: Partner with the UBC Computer Science Student Society — pricing a
     <p class="sp-announce">More sponsors to be announced for 2026–27.</p>
     <div class="sp-rule"></div>
     <div class="sp-tier">
+      <h3 class="sp-tier-label">Silver Sponsors</h3>
+      <div class="sp-logos">
+        <span class="sp-logo" title="Amazon"><img src="/files/sponsors/amazon.png" alt="Amazon" loading="lazy" /></span>
+      </div>
+    </div>
+    <div class="sp-tier">
       <h3 class="sp-tier-label">Bronze Sponsors</h3>
       <div class="sp-logos">
         <span class="sp-logo" title="Jane Street"><img src="/files/sponsors/jane-street.png" alt="Jane Street" loading="lazy" /></span>
@@ -39,7 +46,6 @@ description: Partner with the UBC Computer Science Student Society — pricing a
       <h3 class="sp-tier-label">Past Collaborators</h3>
       <p class="sp-tier-note">Companies CSSS has partnered with in past years</p>
       <div class="sp-logos">
-        <span class="sp-logo" title="Amazon"><img src="/files/sponsors/amazon.png" alt="Amazon" loading="lazy" /></span>
         <span class="sp-logo sp-logo--tall" title="Apple"><img src="/files/sponsors/apple.png" alt="Apple" loading="lazy" /></span>
         <span class="sp-logo" title="Arc'teryx"><img src="/files/sponsors/arcteryx.png" alt="Arc'teryx" loading="lazy" /></span>
         <span class="sp-logo" title="Atlassian"><img src="/files/sponsors/atlassian.png" alt="Atlassian" loading="lazy" /></span>
