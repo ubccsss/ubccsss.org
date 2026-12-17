@@ -33,7 +33,10 @@ description: Partner with the UBC Computer Science Student Society — pricing a
     <div class="sp-tier">
       <h3 class="sp-tier-label">Silver Sponsors</h3>
       <div class="sp-logos">
-        <span class="sp-logo" title="Amazon"><img src="/files/sponsors/amazon.png" alt="Amazon" loading="lazy" /></span>
+            <a class="sp-logo" title="Amazon - Visit their University Talent Job Portal" href="https://atoz.amazon/en-us/jobs/career-programs/university?cmpid=EV_ANAU201201D&adobe_mc=MCMID%3D13211373983591189023206805930960326812%7CMCORGID%3DCCBC879D5572070E7F000101%40AdobeOrg%7CTS%3D1797437373#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Fcareer-programs%2Funiversity%3Fcmpid%3DEV_ANAU201201D">
+                <img src="/files/sponsors/amazon.png" alt="Amazon" loading="lazy" />
+                <p class="sp-tier-note">Amazon Jobs for University Talent</p>
+            </a>
       </div>
     </div>
     <div class="sp-tier">
